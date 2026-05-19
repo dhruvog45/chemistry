@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUSA Revision Portal - Environmental Chemistry & Energy Sources</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+    <style>
+        :root {
+            --bg-page: #f1f5f9;
+            --bg-card: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --primary: #2563eb;
+            --border: #cbd5e1;
+            --tag-energy: #0284c7;
+            --tag-water: #059669;
+            --tag-waste: #dc2626;
+            --tag-ethics: #7c3aed;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', system-ui, sans-serif; background-color: var(--bg-page); color: var(--text-main); line-height: 1.5; padding: 2rem 1rem; }
+        .wrapper { max-width: 1100px; margin: 0 auto; }
+        
+        header { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: white; padding: 2rem; border-radius: 12px; margin-bottom: 2rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); }
+        header h1 { font-size: 1.75rem; margin-bottom: 0.5rem; }
+        header p { font-size: 0.95rem; opacity: 0.9; }
+
+        .card { background: var(--bg-card); border-radius: 12px; border: 1px solid var(--border); padding: 1.75rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1); position: relative; overflow: hidden; }
+        .card::before { content: ''; position: absolute; top: 0; left: 0; width: 6px; height: 100%; }
+        
+        .cat-energy::before { background-color: var(--tag-energy); }
+        .cat-water::before { background-color: var(--tag-water); }
+        .cat-waste::before { background-color: var(--tag-waste); }
+        .cat-ethics::before { background-color: var(--tag-ethics); }
+
+        .badge { display: inline-block; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.75rem; color: white; }
+        .badge-energy { background-color: var(--tag-energy); }
+        .badge-water { background-color: var(--tag-water); }
+        .badge-waste { background-color: var(--tag-waste); }
+        .badge-ethics { background-color: var(--tag-ethics); }
+
+        .q-title { font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; color: #1e293b; display: flex; gap: 0.5rem; }
+        .ans-container { background: #f8fafc; border-radius: 8px; padding: 1.25rem; border: 1px solid #e2e8f0; }
+        
+        .sub-title { font-size: 1rem; font-weight: 600; color: var(--primary); margin: 1rem 0 0.5rem 0; border-bottom: 1px dashed var(--border); padding-bottom: 0.25rem; }
+        .sub-title:first-child { margin-top: 0; }
+
+        ul, ol { padding-left: 1.5rem; margin-bottom: 0.75rem; }
+        li { margin-bottom: 0.4rem; color: var(--text-muted); font-size: 0.95rem; }
+        strong { color: var(--text-main); }
+
+        .eq-box { background: #fff; border-left: 4px solid var(--primary); padding: 0.75rem; border-radius: 4px; margin: 0.75rem 0; font-family: monospace; overflow-x: auto; box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.05); }
+
+        table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+        th, td { border: 1px solid var(--border); padding: 0.6rem 0.8rem; text-align: left; }
+        th { background: #e2e8f0; font-weight: 600; color: #1e293b; }
+        tr:nth-child(even) { background: #ffffff; }
+
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        @media (max-width: 768px) { .grid-2 { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <header>
+            <h1>MUSA High-Yield Study Portal</h1>
+            <p>Environmental Chemistry & Non-Conventional Energy Sources • NEP 2020 Scheme • F.E. Sem-II Summer Session 2026</p>
+        </header>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Non-Conventional Energy</span>
+            <div class="q-title"><span>Q.1)</span> Draw schematic diagram of Hydrogen fuel cell with principle, working and application.</div>
+            <div class="ans-container">
+                <div class="sub-title">Principle [cite: 24]</div>
+                <ul>
+                    <li>Works on the electrochemical reaction between hydrogen and oxygen[cite: 25].</li>
+                    <li>Hydrogen acts as the fuel; oxygen acts as the oxidizing agent[cite: 26].</li>
+                    <li>Converts chemical energy directly into electrical energy[cite: 28].</li>
+                    <li>No combustion takes place, ensuring clean and efficient operation[cite: 29].</li>
+                </ul>
+                
+
+[Image of hydrogen fuel cell]
+
+                <div class="sub-title">Working [cite: 30]</div>
+                <ol>
+                    <li>Hydrogen gas ($H_2$) is supplied to the anode[cite: 31].</li>
+                    <li>Oxygen gas ($O_2$) is supplied to the cathode[cite: 32].</li>
+                    <li>At the anode, hydrogen splits into protons ($H^+$) and electrons ($e^-$) with the help of a catalyst[cite: 33].</li>
+                    <li>Electrons flow through an external circuit, producing electric current[cite: 34].</li>
+                    <li>Protons move through the electrolyte towards the cathode[cite: 35].</li>
+                    <li>At the cathode, oxygen reacts with protons and electrons to form water[cite: 36].</li>
+                </ol>
+                <div class="eq-box">$$\text{Overall Reaction: } 2H_2 + O_2 \rightarrow 2H_2O + \text{Electricity} + \text{Heat [cite: 41]}$$</div>
+                <div class="sub-title">Applications [cite: 42]</div>
+                <ul>
+                    <li>Used in hydrogen fuel cell vehicles (cars, buses, trucks)[cite: 43].</li>
+                    <li>Used in spacecraft and satellites for power generation[cite: 44].</li>
+                    <li>Used for backup power supply in hospitals and buildings[cite: 45].</li>
+                    <li>Used for portable power devices and electricity in remote areas[cite: 46, 47].</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Non-Conventional Energy</span>
+            <div class="q-title"><span>Q.2)</span> What is Biomass energy? What are the advantages and disadvantages of Biomass energy.</div>
+            <div class="ans-container">
+                <p><strong>Biomass energy</strong> is energy produced from natural organic materials like plants, wood, crop waste, and animal dung[cite: 63]. Since these resources can grow again, it is considered a renewable and eco-friendly source of energy[cite: 65].</p>
+                
+                <div class="sub-title">Sources of Biomass [cite: 66]</div>
+                <ul>
+                    <li><strong>Solid Biomass:</strong> Leaves of plants, tree stems (trunks), crop remains, and coastal mangroves[cite: 73, 74].</li>
+                    <li><strong>Liquid Biomass:</strong> Methyl alcohol, methanol, and ethanol produced via fermentation of biomass (mainly in sugar factories)[cite: 77, 78].</li>
+                    <li><strong>Gaseous Biomass:</strong> Biogas / Gobar Gas (methane and ethane) generated via anaerobic digestion of animal dung in biogas plants[cite: 80, 81].</li>
+                </ul>
+
+                <div class="grid-2">
+                    <div>
+                        <div class="sub-title">Advantages [cite: 82]</div>
+                        <ul>
+                            <li>Renewable because organic matter gets naturally regenerated[cite: 83].</li>
+                            <li>Pollution free and produces free organic fertilizers as a byproduct[cite: 86, 87].</li>
+                            <li>Methane gas can run farm machinery and backup electricity generators[cite: 88, 89].</li>
+                            <li>Material is available in-situ (no heavy initial transport needed)[cite: 90].</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="sub-title">Disadvantages [cite: 106]</div>
+                        <ul>
+                            <li>Biomass holds 50% to 90% water, making collection and field transport heavy/difficult[cite: 107].</li>
+                            <li>Direct un-processed consumption generates intense smoke, dust, and foul odors[cite: 108].</li>
+                            <li>Low calorific value if burnt directly; requires biogas plants for efficient conversion[cite: 109, 111].</li>
+                            <li>Requires large layout area for storage, limiting urban deployment[cite: 113, 114].</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Non-Conventional Energy</span>
+            <div class="q-title"><span>Q.3)</span> Define Wind energy? What are the advantages and limitations of Wind energy?</div>
+            <div class="ans-container">
+                <p><strong>Wind energy</strong> is the renewable energy obtained from the natural movement of air[cite: 118]. When wind blows, it rotates the blades of a turbine, which drives a generator to produce electrical energy without causing pollution[cite: 119, 120].</p>
+                
+                <div class="grid-2">
+                    <div>
+                        <div class="sub-title">Advantages [cite: 122]</div>
+                        <ul>
+                            <li>Renewable, eco-friendly, and completely pollution-free[cite: 123, 124].</li>
+                            <li>Fuel cost is zero because wind is freely available[cite: 125].</li>
+                            <li>Low operating and maintenance costs after initial installation[cite: 126].</li>
+                        <li>Helps drastically reduce reliance on conventional fossil fuels[cite: 127].</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="sub-title">Limitations [cite: 128]</div>
+                        <ul>
+                            <li>Wind is not constant; power generation fluctuates heavily[cite: 129].</li>
+                            <li>Initial equipment installation and setup cost is high[cite: 131].</li>
+                            <li>Requires extensive open land areas for setting up wind farms[cite: 132].</li>
+                            <li>Noise and structural visual impact can disturb nearby settlements[cite: 133].</li>
+                            <li>Suitable strictly in regions with consistently high wind speeds[cite: 135].</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-waste">
+            <span class="badge badge-waste">Hazardous Waste Management</span>
+            <div class="q-title"><span>Q.4)</span> Define hazardous waste. Write the characteristics by which the hazardous waste can be identified. Write the sources and composition of hazardous waste.</div>
+            <div class="ans-container">
+                <p><strong>Definition:</strong> Hazardous waste means any waste that poses an inherent danger to health or the environment by itself or in combination with other materials[cite: 147].</p>
+                
+                <div class="sub-title">The Four Core Characteristics [cite: 148]</div>
+                <ul>
+                    <li><strong>Ignitability:</strong> Creates fires under certain ambient conditions or is spontaneously combustible (e.g., waste oils, used industrial solvents)[cite: 155, 156].</li>
+                    <li><strong>Corrosivity:</strong> High acidic or alkaline properties that destroy materials and living tissue by chemical reaction (e.g., battery acid)[cite: 159, 160].</li>
+                    <li><strong>Reactivity:</strong> Unstable properties that cause explosions, toxic fumes, or hazardous gases when heated (e.g., lithium-sulfur batteries, explosives)[cite: 162, 163].</li>
+                    <li><strong>Toxicity:</strong> The capacity to poison or damage organisms when ingested, inhaled, or absorbed (e.g., lead, mercury, methyl alcohol)[cite: 165, 166, 168].</li>
+                </ul>
+
+                <div class="grid-2">
+                    <div>
+                        <div class="sub-title">Sources [cite: 169]</div>
+                        <ul>
+                            <li>Industrial processes (chemical plants, refineries)[cite: 171].</li>
+                            <li>Hospitals and medical laboratories[cite: 172].</li>
+                            <li>Agricultural activities (pesticides, leftover fertilizers)[cite: 173].</li>
+                            <li>Mining and metal processing industries[cite: 174].</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="sub-title">Composition [cite: 178]</div>
+                        <ul>
+                            <li>Heavy metals (lead, mercury, cadmium, arsenic)[cite: 180].</li>
+                            <li>Toxic chemicals, solvents, acids, and alkalis[cite: 191, 193].</li>
+                            <li>Radioactive materials[cite: 196].</li>
+                            <li>Infectious biological wastes[cite: 196].</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-ethics">
+            <span class="badge badge-ethics">Ethics & NRM</span>
+            <div class="q-title"><span>Q.5)</span> What is Natural resource management? Which are the principles of Natural Resource management? Write the importance of NRM.</div>
+            <div class="ans-container">
+                <p><strong>Natural Resource Management (NRM)</strong> is the proper planning, use, conservation, and management of natural resources (water, soil, forests, minerals, wildlife) so they can be used sustainably for present and future generations[cite: 198, 199].</p>
+                
+                <div class="sub-title">Principles of NRM [cite: 200]</div>
+                <ul>
+                    <li><strong>Sustainable Use:</strong> Resources should be used carefully to ensure availability for future generations[cite: 201].</li>
+                    <li><strong>Conservation:</strong> Protecting and preserving resources from direct over-exploitation[cite: 202].</li>
+                    <li><strong>Equitable Use:</strong> Ensuring resources are distributed fairly among people[cite: 204].</li>
+                    <li><strong>Public Participation:</strong> Involving local communities in resource management[cite: 205].</li>
+                    <li><strong>Environmental Protection:</strong> Maintaining ecological balances and reducing active pollution[cite: 206, 207].</li>
+                </ul>
+
+                <div class="sub-title">Importance of NRM [cite: 208]</div>
+                <p>NRM maintains vital ecological balances, prevents overuse and resource wastage, reduces environmental degradation, and supports sustainable green economic development[cite: 210, 211, 212].</p>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Non-Conventional Energy</span>
+            <div class="q-title"><span>Q.6)</span> What is Geothermal energy? Describe the impact of Geothermal energy on environment and state its limitations.</div>
+            <div class="ans-container">
+                <p><strong>Geothermal energy</strong> is the heat energy obtained from inside the Earth[cite: 216]. This subterranean heat produces high-pressure steam, which rotates turbines to generate electrical power[cite: 217].</p>
+                
+                <div class="grid-2">
+                    <div>
+                        <div class="sub-title">Environmental Impacts [cite: 219]</div>
+                        <ul>
+                            <li><strong>Low Air Pollution:</strong> Produces very low air pollution or carbon emissions compared to fossil systems[cite: 221, 222].</li>
+                            <li><strong>Gas Release:</strong> Releases minor trace underground gases like hydrogen sulfide ($H_2S$) and carbon dioxide ($CO_2$)[cite: 224, 237].</li>
+                            <li><strong>Land Subsidence:</strong> Continuous fluid extraction can cause ground sinking in target areas[cite: 238, 239].</li>
+                            <li><strong>Water Pollution:</strong> Improper effluent disposal can contaminate soil and local groundwater with deep minerals[cite: 241].</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="sub-title">Limitations [cite: 242]</div>
+                        <ul>
+                            <li><strong>High Initial Cost:</strong> Deep exploratory drilling and specialized generation equipment are expensive[cite: 243, 244].</li>
+                            <li><strong>Location Specific:</strong> Restricted to unique regions where geological reservoirs exist[cite: 245, 247].</li>
+                            <li><strong>Resource Depletion:</strong> Excessive localized extraction can cause thermal reservoir depletion over time[cite: 247, 248].</li>
+                            <li><strong>Earthquake Risks:</strong> High-pressure drilling and fluid injections can trigger small localized earthquakes[cite: 248, 249].</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-water">
+            <span class="badge badge-water">Water Purification</span>
+            <div class="q-title"><span>Q.7)</span> Explain with principle, neat diagram, advantages and limitation of Reverse osmosis and ion exchange method.</div>
+            <div class="ans-container">
+                <div style="background: #fff; padding: 1rem; border: 1px solid var(--border); border-radius: 6px; margin-bottom: 1.5rem;">
+                    <h3>Method A: Reverse Osmosis (RO) [cite: 251]</h3>
+                    <div class="sub-title">Principle [cite: 260]</div>
+                    <p>When external pressure greater than the natural osmotic pressure is applied onto a saltwater solution, pure water is forced backward through a semi-permeable membrane, leaving behind dissolved salts and impurities[cite: 261, 269, 270].</p>
+                    
+
+[Image of reverse osmosis water purification system]
+
+                    <div class="sub-title">Working [cite: 271]</div>
+                    <ol>
+                        <li>Salty or contaminated water is supplied under high pressure to a semi-permeable membrane[cite: 271].</li>
+                        <li>The thin membrane allows only pure water molecules to pass through its pores[cite: 272].</li>
+                        <li>Dissolved salts, minerals, and micro-contaminants are rejected and flushed out as waste[cite: 273].</li>
+                    </ol>
+
+                    <div class="grid-2">
+                        <div>
+                            <h4>Advantages [cite: 274]</h4>
+                            <ul>
+                                <li>Removes dissolved salts, bacteria, and chemical impurities effectively[cite: 275].</li>
+                                <li>Produces highly purified drinking water[cite: 276].</li>
+                                <li>Requires less direct chemical treatment[cite: 277].</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Limitations [cite: 279]</h4>
+                            <ul>
+                                <li>High installation and membrane maintenance costs[cite: 280].</li>
+                                <li>Membrane is prone to scaling and clogging[cite: 281].</li>
+                                <li>Considerable water wastage during the purification cycle[cite: 282].</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: #fff; padding: 1rem; border: 1px solid var(--border); border-radius: 6px;">
+                    <h3>Method B: Ion Exchange Method [cite: 284]</h3>
+                    <div class="sub-title">Principle [cite: 292]</div>
+                    <p>Works on the principle of exchanging ions between hard water and specialized synthetic resin matrices, replacing undesirable ions with harmless alternatives[cite: 294, 295].</p>
+                    
+                    <div class="sub-title">Working [cite: 296]</div>
+                    <ol>
+                        <li>Hard water passes through a <strong>Cation Exchange Resin Column</strong>, which traps scale-forming calcium ($Ca^{2+}$) and magnesium ($Mg^{2+}$) ions and replaces them with hydrogen ions ($H^+$)[cite: 297].</li>
+                        <li>The water then passes through an <strong>Anion Exchange Resin Column</strong>, which traps chloride ($Cl^-$) and sulfate ($SO_4^{2-}$) ions and replaces them with hydroxide ions ($OH^-$)[cite: 300].</li>
+                        <li>The freed hydrogen ($H^+$) and hydroxide ($OH^-$) ions combine to form ultra-pure demineralized water ($H_2O$)[cite: 301, 308].</li>
+                    </ol>
+
+                    <div class="grid-2">
+                        <div>
+                            <h4>Advantages [cite: 309]</h4>
+                            <ul>
+                                <li>Produces water of very high purity[cite: 311].</li>
+                                <li>Removes nearly all dissolved minerals and salts[cite: 313].</li>
+                                <li>Saturated resins can be chemically regenerated and reused[cite: 315].</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Limitations [cite: 316]</h4>
+                            <ul>
+                                <li>High upfront cost for resins and equipment maintenance[cite: 317].</li>
+                                <li>Resins can be fouled by organic matter or suspended particles[cite: 319].</li>
+                                <li>Requires regular regeneration using concentrated acids and bases[cite: 320].</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-water">
+            <span class="badge badge-water">Water Treatment</span>
+            <div class="q-title"><span>Q.8)</span> Explain Primary, Secondary (Activated Sludge process) and Tertiary process of waste water.</div>
+            <div class="ans-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Treatment Phase</th>
+                            <th>Process Type [cite: 1222]</th>
+                            <th>Core Mechanism & Target Impurities [cite: 1222]</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Primary Treatment [cite: 324]</strong></td>
+                            <td>Physical [cite: 1222]</td>
+                            <td>Uses mechanical bars, screens, and primary sedimentation tanks to filter out large floating materials, sand, grease, and heavy settleable organic solids[cite: 325, 326, 327]. Particulate suspended solids drop out as primary sludge[cite: 326].</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Secondary Treatment (Activated Sludge) [cite: 327]</strong></td>
+                            <td>Biological [cite: 1222]</td>
+                            <td>Injects compressed oxygen into large aeration tanks to support aerobic bacteria[cite: 329]. These microorganisms rapidly consume and decompose dissolved, biodegradable organic matter in the wastewater[cite: 328, 329]. Spikes BOD removal rates by 85% to 90%[cite: 1222].</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tertiary Treatment [cite: 331]</strong></td>
+                            <td>Advanced Chemical [cite: 1222]</td>
+                            <td>The final polishing stage to remove residual trace micro-nutrients (nitrogen, phosphorus), dissolved salts, and pathogens[cite: 332, 1222]. Employs sand filtration, reverse osmosis, and chemical disinfection via chlorination or UV exposure[cite: 333, 1222].</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card cat-water">
+            <span class="badge badge-water">Water Pollution</span>
+            <div class="q-title"><span>Q.9)</span> Explain point and nonpoint sources of water pollution.</div>
+            <div class="ans-container">
+                <div class="grid-2">
+                    <div>
+                        <div class="sub-title">Point Sources [cite: 336, 339]</div>
+                        <p>Pollution inputs originating from a single, distinct, and easily identifiable location or pipe outlet[cite: 340].</p>
+                        <ul>
+                            <li>Factory industrial outlet pipes discharging hazardous solvents and heavy metals[cite: 342, 344].</li>
+                            <li>Docked cargo ships discharging oil-based bilge liquids into coastal water[cite: 345, 346].</li>
+                            <li><strong>Control:</strong> Easy to isolate and treat at the pipe source using targeted treatment technologies[cite: 350, 353].</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="sub-title">Nonpoint Sources [cite: 355]</div>
+                        <p>Diffused, broad, and scattered pollution inputs that accumulate over wide geographic expanses[cite: 356].</p>
+                        <ul>
+                            <li>Agricultural runoff carrying fertilizers, pesticides, and herbicides from crop fields[cite: 358, 359].</li>
+                            <li>Urban storm-water runoff carrying road grime, chemicals, and automotive grease[cite: 362, 363].</li>
+                            <li><strong>Control:</strong> Requires complex watershed planning, specialized agricultural vegetative buffer strips, and extensive reforestation projects[cite: 368, 372, 389].</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-ethics">
+            <span class="badge badge-ethics">Air Pollution Control</span>
+            <div class="q-title"><span>Q.10)</span> Explain with chemical reaction working of catalytic converter.</div>
+            <div class="ans-container">
+                <p><strong>Catalytic converters</strong> are attached directly to internal combustion engine exhaust paths to chemically convert toxic pollutants into harmless products before they leave the tailpipe[cite: 393, 394].</p>
+                
+                <div class="sub-title">Stage I: Reduction Phase ($200-350^\circ\text{C}$) [cite: 395]</div>
+                <p>Exhaust gases pass over a reducing catalyst grid (platinum, rhodium, or iron-chromite), where toxic nitrogen oxides ($NO_x$) are reduced to nitrogen gas ($N_2$)[cite: 395].</p>
+                <div class="eq-box">$$2CO + 2NO \rightarrow 2CO_2 + N_2 [cite: 399]$$</div>
+                
+                <div class="sub-title">Stage II: Oxidation Phase [cite: 396]</div>
+                <p>Supplementary oxygen is introduced, and transition metal oxide catalysts convert toxic carbon monoxide ($CO$) and unburnt hydrocarbons ($HC$) into stable carbon dioxide and water vapor[cite: 396, 397].</p>
+                <div class="eq-box">$$2CO + O_2 \rightarrow 2CO_2 [cite: 404]$$</div>
+                <div class="eq-box">$$\text{Hydrocarbons (HC)} + O_2 \rightarrow CO_2 + H_2O [cite: 405]$$</div>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Energy Audit</span>
+            <div class="q-title"><span>Q.11)</span> What is energy audit? Explain why energy audit is important. Who conduct the energy audit.</div>
+            <div class="ans-container">
+                <p><strong>Definition:</strong> An Energy Audit is a detailed survey and technical analysis conducted by certified Energy Auditors to determine how efficiently an industry or building is using energy and to identify methods to eliminate energy waste[cite: 413].</p>
+                
+                <div class="sub-title">Importance of Energy Audits [cite: 415]</div>
+                <ul>
+                    <li><strong>Reduces Energy Consumption & Cost:</strong> Detects where energy is being wasted, directly lowering monthly electricity and fuel bills[cite: 416, 417, 420].</li>
+                    <li><strong>Improves Equipment Performance:</strong> Suggests better operational methods, technology updates, and optimal equipment usage[cite: 422, 423].</li>
+                    <li><strong>Identifies Safety Problems:</strong> Detects unsafe conditions or defects in high-voltage electrical networks, reducing workplace fire hazards[cite: 425, 426].</li>
+                    <li><strong>Protects Environment:</strong> Lower energy use reduces fossil fuel demand, minimizing greenhouse gas emissions[cite: 432, 433].</li>
+                </ul>
+
+                <div class="sub-title">Regulatory Framework (India) [cite: 438]</div>
+                <p>Under the statutory mandate of the <strong>Energy Conservation Act 2001</strong> and <strong>BEE 2002 Regulations</strong>, designated heavy consumers and electrical distribution corporations are legally required to conduct periodic and annual energy audits[cite: 439, 441].</p>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Non-Conventional Energy</span>
+            <div class="q-title"><span>Q.12)</span> Define Non-conventional energy sources and explain the need for non-conventional energy sources.</div>
+            <div class="ans-container">
+                <p><strong>Definition:</strong> Non-conventional energy sources are clean, renewable energy alternatives that are naturally available and replenish themselves continually without facing depletion over time (e.g., solar, wind, geothermal, tidal, biomass)[cite: 451, 452, 453].</p>
+                
+                <div class="sub-title">The Need for Non-Conventional Energy Sources [cite: 454]</div>
+                <ol>
+                    <li><strong>Increasing Energy Demand:</strong> Rapid population growth, industrial automation, and expanding urbanization continue to stress existing power grids[cite: 455, 456].</li>
+                    <li><strong>Depletion of Conventional Sources:</strong> Conventional fossil fuels (coal, crude oil, natural gas) are finite and facing rapid depletion[cite: 458, 459].</li>
+                    <li><strong>Environmental Protection:</strong> Fossil fuels release high volumes of greenhouse gases that drive global warming; renewable alternatives generate minimal pollution[cite: 461, 462].</li>
+                    <li><strong>Off-Grid Remote Energy Access:</strong> Provides reliable decentralized power to isolated villages or mountains where laying conventional transmission lines is difficult[cite: 472, 473].</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Hydrogen Generation</span>
+            <div class="q-title"><span>Q.13)</span> Explain the Pyrolysis and Gasification process for Biomass for generation of hydrogen.</div>
+            <div class="ans-container">
+                <div class="grid-2">
+                    <div style="background: #fff; padding: 1rem; border: 1px solid var(--border); border-radius: 6px;">
+                        <h3>1. Pyrolysis Process [cite: 474, 475]</h3>
+                        <p><strong>Mechanism:</strong> The high-temperature chemical decomposition of solid biomass stock conducted in the total absence of oxygen ($400-800^\circ\text{C}$)[cite: 477, 480].</p>
+                        <p><strong>Products:</strong> Cracks organic matter into solid char, liquid bio-oil, and a gas mixture containing hydrogen ($H_2$), carbon monoxide ($CO$), and methane ($CH_4$)[cite: 477, 481, 484].</p>
+                    </div>
+                    <div style="background: #fff; padding: 1rem; border: 1px solid var(--border); border-radius: 6px;">
+                        <h3>2. Gasification Process [cite: 502]</h3>
+                        <p><strong>Mechanism:</strong> Converting solid biomass into a combustible synthesis gas mixture (syngas) by reacting it within high-temperature environments ($800-1000^\circ\text{C}$) under a strictly limited supply of oxygen or steam[cite: 504, 506, 507].</p>
+                        <div class="eq-box">$$\text{Biomass} + \text{Limited } O_2 \rightarrow H_2 + CO + CH_4 + CO_2 [cite: 509]$$</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-water">
+            <span class="badge badge-water">Ecology</span>
+            <div class="q-title"><span>Q.14)</span> With schematic diagram explain the phenomenon of thermal stratification of lake water and its effects.</div>
+            <div class="ans-container">
+                <p><strong>Thermal Stratification</strong> is a natural process where standing water bodies split into distinct, horizontal layers with different water densities caused by temperature variances from solar heating[cite: 516, 528, 529].</p>
+                
+                <div class="sub-title">The Three Structural Layers [cite: 530]</div>
+                <ul>
+                    <li><strong>Epilimnion:</strong> The warm, low-density upper layer. It directly absorbs solar radiation and features high dissolved oxygen (D.O.) levels from wind action[cite: 531, 532, 533].</li>
+                    <li><strong>Metalimnion (Thermocline):</strong> The middle layer defined by a sharp, steep temperature drop with increasing depth[cite: 535, 536].</li>
+                    <li><strong>Hypolimnion:</strong> The cold, dense, and dark bottom layer. It is isolated from atmospheric oxygenation, often resulting in very low D.O. levels[cite: 537, 538].</li>
+                </ul>
+
+                <div class="sub-title">Ecological Effects [cite: 546]</div>
+                <p>Restricts the natural vertical distribution of dissolved oxygen[cite: 547]. During extended summer months, this can cause deep hypolimnion layers to experience extreme hypoxia or anoxia, which threatens bottom-dwelling aquatic life[cite: 548, 549].</p>
+            </div>
+        </div>
+
+        <div class="card cat-waste">
+            <span class="badge badge-waste">Solid Waste Management</span>
+            <div class="q-title"><span>Q.15)</span> Define the term waste hierarchy. Explain each section of the waste hierarchy pyramid.</div>
+            <div class="ans-container">
+                <p><strong>Waste Hierarchy</strong> is a progression of solid waste management strategies arranged in order of preference, prioritizing resource preservation and environmental safety[cite: 550, 563, 564].</p>
+                
+                <ol>
+                    <li><strong>Prevention (Most Favored):</strong> Minimizes or completely avoids generating waste directly at the source through smart product design[cite: 573, 579, 580].</li>
+                    <li><strong>Reuse:</strong> Cleaning and reusing items repeatedly for the same purpose without changing their physical form (e.g., refillable containers)[cite: 581, 582].</li>
+                    <li><strong>Recycle:</strong> Processing discarded items (glass, plastic, metals) to reclaim raw materials for manufacturing new products[cite: 583, 586].</li>
+                    <li><strong>Recovery:</strong> Extracting energy or material value from remaining waste through composting, thermal treatment, or anaerobic digestion[cite: 587, 588].</li>
+                    <li><strong>Disposal (Least Favored):</strong> Dumping residual non-recyclable waste into engineered landfills or burning it without energy recovery[cite: 595, 597, 598].</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="card cat-ethics">
+            <span class="badge badge-ethics">Ethics & NRM</span>
+            <div class="q-title"><span>Q.16)</span> Explain environmental ethics and explain its types. Why is it important in natural resource management?</div>
+            <div class="ans-container">
+                <p><strong>Environmental ethics</strong> refers to the moral principles that guide human behavior in relation to the natural environment, balancing human activities with ecosystem preservation[cite: 599, 601].</p>
+                
+                <div class="sub-title">The Three Core Analytical Frameworks [cite: 603]</div>
+                <ul>
+                    <li><strong>Anthropocentric Ethics:</strong> A human-centered perspective viewing nature primarily as a resource base to support human health, economic development, and social welfare[cite: 605, 606, 607].</li>
+                    <li><strong>Biocentric Ethics:</strong> A life-centered perspective holding that all living organisms possess an inherent right to exist, regardless of their utility to human endeavors[cite: 611, 612].</li>
+                    <li><strong>Ecocentric Ethics:</strong> An ecosystem-centered view valuing whole ecological networks, including living organisms, water resources, soils, and landforms, as interconnected systems[cite: 615, 616].</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Hydropower</span>
+            <div class="q-title"><span>Q.17)</span> With schematic neat diagram explain the working of Hydroelectrical plant.</div>
+            <div class="ans-container">
+                <p><strong>Mechanism:</strong> A dam collects and holds water at an elevated height, storing potential energy[cite: 643, 651, 660]. When control gates open, water surges down high-velocity pressure conduits called penstocks[cite: 644]. This high-speed stream strikes turbine blades, driving a generator to produce electricity via electromagnetic induction[cite: 646, 647].</p>
+                
+                <div class="sub-title">Core Technical Terms [cite: 651]</div>
+                <ul>
+                    <li><strong>Head Race:</strong> The high water level in the main reservoir behind the dam[cite: 653].</li>
+                    <li><strong>Tail Race:</strong> The lower water level channel where water discharges after exiting the turbines[cite: 654].</li>
+                    <li><strong>Penstock:</strong> High-pressure pipelines that channel water from the dam to the turbines[cite: 656].</li>
+                    <li><strong>Nozzle:</strong> Replaces pressure energy with high-velocity kinetic energy jets right before water strikes the turbine blades[cite: 658].</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card cat-water">
+            <span class="badge badge-water">Water Treatment</span>
+            <div class="q-title"><span>Q.18)</span> Explain with principle, neat diagram, advantages and limitation of Electrodialysis and chemical oxidation reduction method.</div>
+            <div class="ans-container">
+                <div style="background: #fff; padding: 1rem; border: 1px solid var(--border); border-radius: 6px; margin-bottom:1.5rem;">
+                    <h3>1. Electrodialysis [cite: 662, 666]</h3>
+                    <p><strong>Principle:</strong> Relies on the forced migration of dissolved ions through alternating cation- and anion-selective membranes under an applied direct current (DC) electric field[cite: 675].</p>
+                    
+                    <p><strong>Limitations:</strong> High upfront cost for specialized membranes, high power consumption, and prone to membrane fouling by suspended solids[cite: 689, 691, 692].</p>
+                </div>
+
+                <div style="background: #fff; padding: 1rem; border: 1px solid var(--border); border-radius: 6px;">
+                    <h3>2. Chemical Oxidation-Reduction (Redox) Method [cite: 710]</h3>
+                    <p><strong>Principle:</strong> Transforming hazardous, dissolved contaminants into stable, non-toxic, or insoluble molecules by transferring electrons during managed chemical redox reactions within wastewater streams[cite: 720, 721, 726].</p>
+                    <div class="eq-box">$$4Fe^{2+} + O_2 + 10H_2O \rightarrow 4Fe(OH)_3\downarrow + 8H^+ [cite: 758]$$</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-waste">
+            <span class="badge badge-waste">Solid Waste Management</span>
+            <div class="q-title"><span>Q.19)</span> Explain in detail about Integrated solid waste management.</div>
+            <div class="ans-container">
+                <p><strong>Integrated Solid Waste Management (ISWM)</strong> is a multi-tiered approach that coordinates waste reduction, source segregation, efficient collection, transport logistics, processing treatments, and safe final disposal to manage solid waste sustainably[cite: 760, 762].</p>
+                
+                <div class="sub-title">The Functional Steps [cite: 764]</div>
+                <p>1. <strong>Generation Tracking:</strong> Quantifying waste outputs at the source[cite: 765, 768]. <br>
+                2. <strong>Source Reduction:</strong> Using minimal packaging to reduce initial waste volumes[cite: 768, 770]. <br>
+                3. <strong>Segregation:</strong> Separating materials into biodegradable, recyclable, and hazardous bins[cite: 773, 774]. <br>
+                4. <strong>Processing:</strong> Reclaiming material and energy value via composting, recycling, or anaerobic digestion[cite: 778, 779]. <br>
+                5. <strong>Final Disposal:</strong> Burying remaining non-recyclable residues in engineered sanitary landfills[cite: 781, 784].</p>
+            </div>
+        </div>
+
+        <div class="card cat-water">
+            <span class="badge badge-water">Water Pollution</span>
+            <div class="q-title"><span>Q.20)</span> With neat schematic diagram explain Eutrophication in detail.</div>
+            <div class="ans-container">
+                <p><strong>Definition:</strong> The progressive ecological degradation of a body of water caused by artificial enrichment with excess nutrients like nitrates and phosphates, leading to massive blooms of surface algae[cite: 803, 804, 805, 806].</p>
+                
+                <div class="grid-2">
+                    <div>
+                        <div class="sub-title">Mechanism & Causes [cite: 815]</div>
+                        <ul>
+                            <li>Excess agricultural fertilizers wash into waterways through field irrigation or heavy rainfall[cite: 816].</li>
+                            <li>Untreated municipal sewage and animal wastes discharge nutrients directly into lakes[cite: 818].</li>
+                            <li>This nutrient surplus triggers rapid, uncontrolled growth of dense surface algal blooms[cite: 816, 822].</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="sub-title">Consequences & Effects [cite: 820]</div>
+                        <ul>
+                            <li>The thick surface layer blocks sunlight, halting deep-water photosynthesis[cite: 808, 817].</li>
+                            <li>Dying algae consume dissolved oxygen (D.O.) during decomposition, while Biochemical Oxygen Demand (BOD) spikes[cite: 814, 826].</li>
+                            <li>Low oxygen levels cause widespread fish suffocation, creating aquatic dead zones[cite: 810, 824, 825].</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-ethics">
+            <span class="badge badge-ethics">Air Pollution</span>
+            <div class="q-title"><span>Q.21)</span> Define Gaseous pollutant and How are gaseous pollutants measured?</div>
+            <div class="ans-container">
+                <p><strong>Definition:</strong> Any harmful gas concentration present in the atmosphere (carbon monoxide, sulfur dioxide, nitrogen oxides, ground-level ozone) that threatens human health, crops, or ecosystem balances[cite: 847, 849, 852].</p>
+                
+                <div class="sub-title">Measurement Methodologies [cite: 853]</div>
+                <ul>
+                    <li><strong>Gas Sampling Pumps:</strong> Draws ambient air samples through specialized capture media for laboratory analysis[cite: 854, 855].</li>
+                    <li><strong>Absorption Method:</strong> Bubbles air samples through chemical solutions that absorb specific target gases[cite: 856, 857].</li>
+                    <li><strong>Spectroscopic Systems:</strong> Uses Infrared (IR) or Ultraviolet (UV) light absorption profiles to measure gas concentrations[cite: 858, 859].</li>
+                    <li><strong>Electrochemical Sensors:</strong> Measures electrical signals produced during chemical reactions with target gases in portable detectors[cite: 862, 863].</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Macro-Economics</span>
+            <div class="q-title"><span>Q.22)</span> Describe energy consumption practices in developed and developing countries.</div>
+            <div class="ans-container">
+                <div class="grid-2">
+                    <div>
+                        <div class="sub-title">Developed Nations [cite: 868]</div>
+                        <ul>
+                            <li>High per-capita energy consumption driven by advanced industries and automation[cite: 869, 874].</li>
+                            <li>Energy use is heavily allocated toward the industrial, commercial transportation, and HVAC sectors[cite: 875].</li>
+                            <li>Enjoys advanced grid infrastructure and high household appliance usage[cite: 877, 878].</li>
+                            <li>Actively expanding the share of renewable and nuclear energy on the grid[cite: 879].</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="sub-title">Developing Nations [cite: 880]</div>
+                        <ul>
+                            <li>Much lower per-capita energy consumption, though expanding rapidly[cite: 881, 883].</li>
+                            <li>Significant reliance on traditional biomass, firewood, and dried animal dung cakes in rural areas[cite: 882].</li>
+                            <li>Grid infrastructure can be limited or unreliable in certain regions[cite: 884].</li>
+                            <li>Experiencing a transition toward natural gas and modern renewable grids to support development[cite: 885].</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Biomass Extraction</span>
+            <div class="q-title"><span>Q.23)</span> How can biomass be used to generate energy (direct & indirect uses)?</div>
+            <div class="ans-container">
+                <ul>
+                    <li><strong>Direct Use Method [cite: 891, 892]:</strong> Burning raw biomass stock (firewood, sugarcane bagasse, rice husks, dung cakes) directly in furnaces or boilers to generate heat or produce steam that drives electricity turbines[cite: 893, 897, 898, 901, 902].</li>
+                    <li><strong>Indirect Use Method [cite: 891, 919]:</strong> Converting raw biomass into intermediate clean fuels via biochemical or chemical processes[cite: 920]. Includes anaerobic digestion to produce methane-rich biogas, fermenting starch crops into bioethanol, and chemical processing to produce biodiesel[cite: 922, 924, 927, 929, 931, 932].</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Hydropower</span>
+            <div class="q-title"><span>Q.24)</span> With schematic diagram explain the working of Hydro power energy with its advantages and disadvantages.</div>
+            <div class="ans-container">
+                <p><strong>Principle:</strong> Converts the potential energy of water stored at an elevation into kinetic energy as it flows downward, which turns a mechanical turbine connected to an electricity generator[cite: 952, 960, 962, 963, 964].</p>
+                
+                <div class="grid-2">
+                    <div>
+                        <div class="sub-title">Core Advantages [cite: 1003]</div>
+                        <ul>
+                            <li>Renewable source fueled by the natural hydrologic cycle[cite: 1005, 1006].</li>
+                            <li>Eco-friendly operation with minimal air emissions during generation[cite: 1007, 1008].</li>
+                            <li>Low operational and maintenance costs after initial setup[cite: 1009, 1010].</li>
+                            <li>Dams provide multipurpose benefits like irrigation and flood control[cite: 1013, 1014].</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="sub-title">Disadvantages [cite: 1017]</div>
+                        <ul>
+                            <li>High upfront capital cost for dam and power station construction[cite: 1018, 1020].</li>
+                            <li>Submerges extensive upstream forest and wildlife habitats[cite: 1021, 1022].</li>
+                            <li>Can displace local communities during reservoir construction[cite: 1023, 1024].</li>
+                            <li>Disrupts aquatic ecosystems and blocks fish migration paths[cite: 1027, 1028].</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-ethics">
+            <span class="badge badge-ethics">Ozone Layer Depletion</span>
+            <div class="q-title"><span>Q.25)</span> Explain the mechanism of ozone layer depletion with chemical reactions and its effects.</div>
+            <div class="ans-container">
+                <div class="sub-title">The Three-Stage Destruction Cycle [cite: 1041, 1044]</div>
+                <p><strong>Step 1: Photolytic Cleavage</strong> — High-energy solar UV radiation strikes chlorofluorocarbon ($CFC$) molecules in the stratosphere, releasing highly reactive free chlorine radicals ($Cl\cdot$)[cite: 1045, 1047, 1048].</p>
+                <div class="eq-box">$$CFCl_3 \xrightarrow{\text{UV}} CFCl_2 + Cl\cdot [cite: 1049]$$</div>
+                
+                <p><strong>Step 2: Ozone Destruction</strong> — The free chlorine radical attacks an ozone molecule ($O_3$), stripping away an oxygen atom to form chlorine monoxide ($ClO$)[cite: 1051, 1053].</p>
+                <div class="eq-box">$$Cl\cdot + O_3 \rightarrow ClO + O_2 [cite: 1052]$$</div>
+                
+                <p><strong>Step 3: Radical Regeneration</strong> — Chlorine monoxide reacts with free atomic oxygen ($O$), releasing the chlorine radical back into the atmosphere to repeat the cycle thousands of times[cite: 1054, 1055, 1057].</p>
+                <div class="eq-box">$$ClO + O \rightarrow Cl\cdot + O_2 [cite: 1055]$$</div>
+
+                <div class="sub-title">Environmental & Health Effects [cite: 1061]</div>
+                <p>Allows dangerous UV rays to reach the Earth's surface, causing higher rates of skin cancer and cataracts in humans, damaging plant photosynthesis, and disrupting marine phytoplankton food chains[cite: 1062, 1063, 1067, 1070, 1078, 1080].</p>
+            </div>
+        </div>
+
+        <div class="card cat-energy">
+            <span class="badge badge-energy">Solar Cells</span>
+            <div class="q-title"><span>Q.26)</span> With schematic diagram explain the working of photovoltaic cell with its advantages and limitation.</div>
+            <div class="ans-container">
+                <p><strong>Principle:</strong> Operates on the photovoltaic effect, where semiconductor materials absorb photon energy from sunlight to generate electric current[cite: 1084, 1097, 1098, 1106].</p>
+                
+                <div class="sub-title">Step-by-Step Working Mechanism [cite: 1124]</div>
+                <ol>
+                    <li>Solar radiation containing photons strikes the surface of the photovoltaic cell[cite: 1125, 1126].</li>
+                    <li>The semiconductor material absorbs photon energy, exciting valence electrons and creating free electron-hole pairs[cite: 1127, 1128, 1130].</li>
+                    <li>The internal electric field at the P-N junction drives free electrons toward the N-side and holes toward the P-side[cite: 1131, 1132].</li>
+                    <li>These separated charges flow out through metallic contacts into an external circuit, generating direct current (DC) electricity[cite: 1133, 1134, 1136].</li>
+                </ol>
+
+                <div class="grid-2">
+                    <div>
+                        <div class="sub-title">Advantages [cite: 1155]</div>
+                        <ul>
+                            <li>Renewable, inexhaustible, and pollution-free energy[cite: 1156, 1157, 1159].</li>
+                            <li>Low operating and maintenance costs after initial setup[cite: 1160, 1161].</li>
+                            <li>Provides clean power to isolated, off-grid locations[cite: 1162, 1163].</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="sub-title">Limitations [cite: 1169]</div>
+                        <ul>
+                            <li>High upfront cost for panels, inverters, and battery storage systems[cite: 1170, 1171, 1178].</li>
+                            <li>Output is weather-dependent and drops to zero at night[cite: 1173, 1174].</li>
+                            <li>Low conversion efficiency, typically around 15% to 25%[cite: 1179, 1180].</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card cat-water">
+            <span class="badge badge-water">Quick Reference Tables</span>
+            <div class="q-title"><span>Q.27)</span> High-Yield Core Revision Summary Suites</div>
+            <div class="ans-container">
+                <div class="sub-title">Temporary vs Permanent Water Hardness [cite: 1181, 1182]</div>
+                <table>
+                    <thead>
+                        <tr><th>Temporary Hardness (Carbonate) [cite: 1184, 1191]</th><th>Permanent Hardness (Non-Carbonate) [cite: 1184, 1191]</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Caused by dissolved calcium and magnesium bicarbonates [$Ca(HCO_3)_2, Mg(HCO_3)_2$] [cite: 1184, 1211].</td><td>Caused by dissolved calcium and magnesium sulfates or chlorides ($CaSO_4, MgCl_2, CaCl_2$)[cite: 1184, 1217].</td></tr>
+                        <tr><td>Can be easily removed by simple boiling [cite: 1184, 1193].</td><td>Cannot be removed by boiling; requires specialized chemical treatment[cite: 1184, 1194].</td></tr>
+                        <tr><td>Removed via boiling or Clark's lime treatment method [cite: 1210].</td><td>Removed via Ion Exchange, Zeolite beds, or Lime-Soda processes[cite: 1216].</td></tr>
+                    </tbody>
+                </table>
+
+                <div class="sub-title">Biochemical Oxygen Demand (BOD) vs Chemical Oxygen Demand (COD) [cite: 1261]</div>
+                <table>
+                    <thead>
+                        <tr><th>Biochemical Oxygen Demand (BOD) [cite: 1263]</th><th>Chemical Oxygen Demand (COD) [cite: 1263]</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Measures oxygen required by microbes to biochemically decompose organic waste [cite: 1263].</td><td>Measures oxygen required to chemically oxidize both organic and inorganic matter[cite: 1263].</td></tr>
+                        <tr><td>Determined using biological incubation processes that take 5 days to complete [cite: 1263].</td><td>Determined using strong chemical oxidizing agents over 2 to 3 hours[cite: 1263].</td></tr>
+                        <tr><td>BOD values are consistently lower than COD values for a given sample [cite: 1263].</td><td>COD values are generally higher because they account for non-biodegradable waste[cite: 1263].</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card cat-ethics">
+            <span class="badge badge-ethics">Core Short Notes Summary Matrix</span>
+            <div class="q-title"><span>Q.28)</span> Core Short Notes Summary Matrix</div>
+            <div class="ans-container">
+                <ul>
+                    <li><strong>Wastewater Characteristics [cite: 1265]:</strong> Physical indicators include color changes, foul odors ($H_2S$), temperature spikes, and high turbidity[cite: 1268]. Chemical metrics monitor pH levels, toxic heavy metals, dissolved nitrates, and BOD/COD indices[cite: 1274]. Biological indicators track the presence of pathogenic bacteria or viruses[cite: 1286].</li>
+                    <li><strong>Solid Waste Sources [cite: 1287]:</strong> Generated across residential households (food waste, paper, plastics), commercial spaces, manufacturing lines, construction sites (rubble, concrete), and hospitals (infectious biomedical wastes)[cite: 1291, 1292, 1293, 1295, 1297].</li>
+                    <li><strong>Photochemical Smog [cite: 1299]:</strong> A brownish atmospheric haze that forms over dense urban areas with heavy traffic[cite: 1301, 1304]. It is triggered when sunlight drives chemical reactions between nitrogen oxides ($NO_x$) and unburnt hydrocarbons ($HC$), producing toxic secondary pollutants like ground-level ozone ($O_3$) and PAN[cite: 1300, 1302, 1303].</li>
+                    <li><strong>Responsible Consumption [cite: 1327]:</strong> Using natural resources, products, and energy sustainably to minimize waste and environmental damage[cite: 1328]. Examples include using reusable bags, minimizing food waste, and choosing public transit or energy-efficient devices[cite: 1335, 1336, 1338, 1339].</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
